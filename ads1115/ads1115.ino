@@ -1,3 +1,12 @@
+/**
+ * @file ads1115.ino
+ * @brief Archived Arduino sketch from the ADS1115-I2C-ADC-PGA repository.
+ * @note Documentation-only change: control logic, pin definitions,
+ *       constants, and timing are preserved verbatim. Electrical
+ *       characteristics not present in the source are
+ *       [Not specified in source; verify against physical hardware].
+ */
+
 /*
  * ADS1115 Analog to Digital Converter
  *
